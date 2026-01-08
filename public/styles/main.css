@@ -1,0 +1,242 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0%;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+  max-width: 100%;
+  height: 700px;
+  padding: 20px;
+  background-color: #fff;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  padding-top: 10px;
+  background: linear-gradient(to right,rgba(243, 243, 142, 0.785),rgba(252, 252, 77, 0.626),rgba(155, 155, 34, 0.714));
+
+}
+
+h1 {
+  text-align: center;
+}
+
+h3 {
+  margin: 0;
+}
+
+.answer-container {
+  width: 100%;
+  text-align: center;
+}
+
+input {
+  text-align: center;
+  width: 30%;
+  margin: 10px auto;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+button {
+  font-weight: 800;
+  letter-spacing: 2px;
+  font-size: large;
+  display: block;
+  width: 20%;
+  padding: 10px;
+  background-color: #ffca00;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.horizontal-container {
+  display: flex;
+  justify-content: space-between;
+}
+
+button:hover {
+  background-color: #ffd500;
+}
+
+#result {
+  text-align: center;
+  font-size: 24px;
+}
+
+.checkmark {
+  color: transparent;
+  animation: checkmark 0.5s ease;
+}
+
+.cross {
+  color: transparent;
+  animation: cross 0.5s ease;
+}
+
+@keyframes checkmark {
+  0% {
+    color: transparent;
+  }
+  100% {
+    color: green;
+  }
+}
+
+@keyframes cross {
+  0% {
+    color: transparent;
+  }
+  100% {
+    color: red;
+  }
+}
+
+.restart-button {
+  font-weight: 800;
+  letter-spacing: 2px;
+  font-size: large;
+  text-decoration: none;
+  display: block;
+  width: 50%;
+  padding: 10px;
+  color: #000;
+  background: linear-gradient(to right,rgb(255, 255, 65));
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  position: relative;
+  top: 18.9%;
+  left: 55%;
+  text-align: center;
+}
+.container-1{
+  height: 100%;
+  width: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+  display: flex;
+  justify-content: center;
+  justify-items: center;
+  background: linear-gradient(to right,rgba(243, 243, 142, 0.785),rgba(252, 252, 77, 0.626),rgba(155, 155, 34, 0.714));
+}
+#input{
+font-weight: 600;
+color: #121212;
+position: relative;
+top: 20%;
+left: 20%;
+} 
+#label{
+  font-weight: 600;
+  color: #121212;
+  position: relative;
+  top: 20%;
+  left: 20%;
+}
+textarea{
+  font-weight: 600;
+  color: #121212;
+  position: relative;
+  top: 20%;
+  left: 25%;
+}
+.btn{
+  position: relative;
+  top: 25%;
+  width: 50%;
+  text-align: center;
+  color: #000;
+  background: linear-gradient(to right,rgb(255, 255, 65));
+}
+.number{
+  position: relative;
+  left: 17%;
+}
+.name{
+  position: relative;
+  left: 30%;
+  margin-left: 3.5%;
+}
+.email{
+  position: relative;
+  margin-left: 3.4%;
+}
+@media (max-width: 376px) {
+.container{
+    width: 89.4%;
+    height:604px;
+    }
+  h1 {
+    font-size: 22px;
+  }
+
+  h3 {
+    font-size: 16px;
+    text-align: center;
+  }
+
+  input {
+    width: 50%;
+    font-size: 10px;
+  }
+
+  button {
+    font-size: 16px;
+    padding: 12px;
+    width: 50%;
+    margin-left: 26%;
+  }
+  
+  .horizontal-container {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  #result {
+    font-size: 18px;
+  }
+  .restart-button {
+    width: 80%;
+    top: 0;
+    left: 0;
+    margin: 20px auto;
+  }
+
+  .container-1 {
+    flex-direction: column;
+  } 
+
+  #input,
+  #label,
+  textarea {
+    top: 0;
+    left: 0;
+    width: 70%;
+    margin: 10px auto;
+    display: block;
+  }
+
+  textarea {
+    height: 80px;
+  }
+
+  .btn {
+    width: 80%;
+    top: 0;
+    margin: 20px auto;
+    display: block;
+  }
+
+  .number,
+  .name,
+  .email {
+    left: 0;
+    margin-left: 0;
+    text-align: center;
+  }
+}
